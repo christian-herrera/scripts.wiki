@@ -25,7 +25,7 @@ En el archivo `.env` se deberán dejar las siguientes variables:
 
 ## Credenciales de Telegram
 - `TELEGRAM_TOKEN`: Es el Token que devuelve el bot `@BotFather` al momento de la creación del bot.
-- `TELEGRAM_CHAT_ID`: Es el ID asociado al chat, se puede obtener haciendo consultas a la url: *[getUpdates](https://api.telegram.org/bot{TELEGRAM_TOKEN}/getUpdates)*.
+- `TELEGRAM_CHAT_ID`: Es el ID asociado al chat, se puede obtener haciendo consultas a la url: *[getUpdates](https://api.telegram.org/bot<TELEGRAM_TOKEN>/getUpdates)*.
 
 
 ## Demás Variables
