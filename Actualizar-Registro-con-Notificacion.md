@@ -1,4 +1,4 @@
-El script permite leer el registro de Cloudflare, leer la IP Publica actual y luego, en caso de diferir, actualizar el registro correspondiente en CloudFLare. Adicionalmente, se utiliza lo desarrollado en [Send-HTML-Message](../../Telegram-bot/send-html-message/README.md) para enviar la notificación al Bot de Telegram.
+El script permite leer el registro de Cloudflare, leer la IP Publica actual y luego, en caso de diferir, actualizar el registro correspondiente en CloudFLare. Adicionalmente, se utiliza lo desarrollado en [Send-HTML-Message](Enviar-Mensaje-HTML) para enviar la notificación al Bot de Telegram.
 
 <br>
 
